@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Project</title>
+    <link rel="stylesheet" href="order-style.css">
+</head>
+<body>
+    
+    <header>
+        <span>Suwadou's Kitchen</span>
+    
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="menu.html">Menu</a></li>
+                <li><a href="hours.html">Hours</a></li>
+                <li><a href="order.html">Order</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <h1>Order Ahead</h1>
+        <p>Tell us what you want and when you will collect it.</p>
+    </section>
+
+    <section class="order">
+        <h2>Your order</h2>
+    
+        <form class="order-form">
+            <label for="name">Your name</label>
+            <input type="text" id="name" name="name" placeholder="Fatou Ndow">
+    
+            <label for="phone">Phone number</label>
+            <input type="tel" id="phone" name="phone" placeholder="+220 ...">
+    
+            <label for="dish">Which dish?</label>
+            <select id="dish" name="dish">
+                <option>Domoda</option>
+                <option>Benachin</option>
+                <option>Yassa</option>
+            </select>
+    
+            <label for="time">Collection time</label>
+            <input type="time" id="time" name="time">
+    
+            <label for="notes">Anything else?</label>
+            <textarea id="notes" name="notes" rows="4" placeholder="No pepper, extra rice..."></textarea>
+    
+            <button type="submit">Send my order</button>
+        </form>
+    </section>
+
+    <section class="steps">
+        <h2>How ordering works</h2>
+    
+        <div class="container step-row">
+            <article class="step">
+                <span class="num">1</span>
+                <h3>Send your order</h3>
+                <p>Fill in the form with your dish and a time.</p>
+            </article>
+    
+            <article class="step">
+                <span class="num">2</span>
+                <h3>We call to confirm</h3>
+                <p>We ring you back within 15 minutes.</p>
+            </article>
+    
+            <article class="step">
+                <span class="num">3</span>
+                <h3>Collect and pay</h3>
+                <p>Pay when you collect. Cash or Wave.</p>
+            </article>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-cols">
+    
+            <div>
+                <h3>Suwadou's Kitchen</h3>
+                <p>Home-cooked Gambian food in Serrekunda since 2015.</p>
+            </div>
+    
+            <div>
+                <h3>Pages</h3>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="menu.html">Menu</a></li>
+                    <li><a href="hours.html">Opening Hours</a></li>
+                    <li><a href="order.html">Order</a></li>
+                </ul>
+            </div>
+    
+            <div>
+                <h3>Contact</h3>
+                <ul>
+                    <li>Brikama Highway, Fajikunda</li>
+                    <li>+220 83 507 6277</li>
+                    <li>hello@example.com</li>
+                </ul>
+            </div>
+    
+            <div>
+                <h3>Follow us</h3>
+                <ul>
+                    <li><a href="#">TikTok</a></li>
+                    <li><a href="#">Instagram</a></li>
+                </ul>
+            </div>
+    
+        </div>
+    
+        <p class="copyright">&copy; 2026 Suwadou's Kitchen. Built by Muhammed Fofana.</p>
+    </footer>
+    </body>
+    </html>

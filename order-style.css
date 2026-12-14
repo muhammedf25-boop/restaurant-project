@@ -1,0 +1,188 @@
+/* ---------- Basics ---------- */
+:root {
+  --nav-bg: #6f2f1b;
+  --hero-bg: #b54a20;
+  --accent: #b54a20;
+  --cream: #f8f3ec;
+  --text: #222222;
+  --border: #e5e0d8;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: "Poppins", Arial, sans-serif;
+  color: var(--text);
+  line-height: 1.5;
+  background: #fff;
+}
+
+a { color: inherit; text-decoration: none; }
+ul { list-style: none; }
+
+.container {
+  width: 100%;
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+h2 { text-align: center; font-size: 24px; margin-bottom: 28px; }
+
+/* ---------- Header ---------- */
+.site-header { background: var(--nav-bg); color: #fff; }
+
+.nav {
+  height: 60px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.logo { font-size: 17px; font-weight: 700; }
+.nav-links { display: flex; gap: 22px; }
+.nav-links a { font-size: 13px; font-weight: 500; padding-bottom: 2px; }
+
+.nav-links a.active,
+.nav-links a:hover { border-bottom: 2px solid #fff; }
+
+/* ---------- Hero ---------- */
+.hero {
+  background: var(--hero-bg);
+  color: #fff;
+  text-align: center;
+  padding: 48px 20px 52px;
+}
+
+.hero h1 { font-size: 34px; margin-bottom: 8px; }
+.hero p  { font-size: 14px; }
+
+/* ---------- Your order (form) ---------- */
+.order { padding: 56px 20px 70px; }
+
+.order-form {
+  max-width: 340px;
+  margin: 0 auto;
+  padding: 22px;
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  background: #fff;
+  display: flex;
+  flex-direction: column;
+}
+
+.order-form label {
+  font-size: 12px;
+  font-weight: 600;
+  margin: 14px 0 6px;
+}
+
+.order-form label:first-child { margin-top: 0; }
+
+.order-form input,
+.order-form select,
+.order-form textarea {
+  font-family: inherit;
+  font-size: 13px;
+  padding: 11px 12px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: #fff;
+  width: 100%;
+}
+
+.order-form input:focus,
+.order-form select:focus,
+.order-form textarea:focus {
+  outline: 2px solid var(--accent);
+  outline-offset: 1px;
+}
+
+.order-form textarea { resize: vertical; }
+
+.order-form button {
+  margin-top: 20px;
+  font-family: inherit;
+  font-size: 13px;
+  font-weight: 600;
+  color: #fff;
+  background: var(--accent);
+  border: none;
+  border-radius: 999px;
+  padding: 12px;
+  cursor: pointer;
+}
+
+.order-form button:hover { background: #99400f; }
+
+/* ---------- How ordering works ---------- */
+.steps { background: var(--cream); padding: 50px 0 60px; }
+
+.step-row { display: flex; gap: 16px; }
+
+.step {
+  flex: 1;
+  background: #fff;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.06);
+}
+
+.num {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background: var(--accent);
+  color: #fff;
+  font-size: 13px;
+  font-weight: 600;
+  margin-bottom: 12px;
+}
+
+.step h3 { font-size: 15px; margin-bottom: 6px; }
+.step p  { font-size: 13px; color: #555; }
+
+/* footer */
+footer {
+  background: #222;
+  color: #fff;
+  padding: 40px 8% 20px;
+  font-size: 0.8rem;
+}
+
+.footer-cols {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 32px;
+  justify-content: space-between;
+}
+
+.footer-cols > div {
+  flex: 1 1 160px;
+}
+
+footer h3 {
+  font-size: 0.85rem;
+  margin-bottom: 10px;
+}
+
+footer ul {
+  list-style: none;
+}
+
+footer li {
+  margin-bottom: 6px;
+  color: #ddd;
+}
+
+footer .copyright {
+  text-align: center;
+  margin-top: 32px;
+  padding-top: 16px;
+  border-top: 1px solid #444;
+  color: #ccc;
+  font-size: 0.75rem;
+}
